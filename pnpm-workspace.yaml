@@ -1,0 +1,9 @@
+# pnpm 11 默认拦截依赖的构建脚本（postinstall），此处显式放行需要的包
+allowBuilds:
+  esbuild: true
+  # 若后续依赖需要构建脚本（如 node-gyp 类），在此追加：
+  # sharp: true
+
+# 关闭「最小发布年龄」策略（standalone 版存在 callback 缺失问题，显式置 0 规避）
+minimumReleaseAge: 0
+minimumReleaseAgeStrict: false
